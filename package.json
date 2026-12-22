@@ -1,0 +1,26 @@
+{
+  "name": "employee-attendance-automation",
+  "version": "1.0.0",
+  "description": "Backend attendance monitoring &amp; WhatsApp notification automation system",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohamedFarouk01/employee-attendance-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MohamedFarouk01/employee-attendance-automation/issues"
+  },
+  "homepage": "https://github.com/MohamedFarouk01/employee-attendance-automation#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
