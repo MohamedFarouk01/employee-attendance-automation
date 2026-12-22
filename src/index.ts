@@ -1,7 +1,6 @@
 import { getAttendanceStatus, type Attendance } from "./attendance";
 import { buildAttendanceNotification } from "./notifications";
-import { NotificationDeduplicator } from "./notificationDedup";
-
+import { registerNotificationIfNew } from "./persistentNotificationDedup";
 type AttendanceRecord = Attendance & {
   employeeId: number;
   date: string;
@@ -38,8 +37,6 @@ const records: AttendanceRecord[] = [
   }
 ];
 
-const deduplicator = new NotificationDeduplicator();
-
 for (const record of records) {
   const status = getAttendanceStatus(record);
 
@@ -51,7 +48,7 @@ for (const record of records) {
     continue;
   }
 
-  const isNew = deduplicator.registerIfNew(
+  const isNew = registerNotificationIfNew(
     record.employeeId,
     record.date,
     status
