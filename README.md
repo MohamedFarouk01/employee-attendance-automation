@@ -2,7 +2,7 @@
 
 A TypeScript backend project for processing employee attendance records, detecting incomplete attendance, managing notification records, and generating PDF reports.
 
-This independent portfolio demonstration is inspired by professional experience with attendance automation and system integrations.
+This educational project was developed with AI-assisted coding tools to explore backend automation, attendance processing, and system integrations.
 
 ## Technologies
 
@@ -18,35 +18,41 @@ This independent portfolio demonstration is inspired by professional experience 
 ## Features
 
 ### 1. Attendance Processing
+
 - Detect missing check-ins.
 - Detect missing check-outs.
 - Identify complete attendance records.
 - Process sample employee attendance data.
 
 ### 2. Notification System
+
 - Generate notification messages for incomplete attendance.
 - Skip notifications for complete records.
 - Prevent duplicate notification registration.
 - Store notification records in SQLite.
 
 ### 3. PDF Reports
+
 - Generate employee attendance reports.
 - Include individual attendance details.
 - Calculate attendance statistics.
 - Export reports as PDF files.
 
 ### 4. REST API
+
 The application provides four endpoints:
 
 | Method | Endpoint | Description |
-|---|---|---|
+|--------|----------|-------------|
 | GET | `/health` | Check server status |
 | GET | `/attendance` | Retrieve sample attendance records |
 | GET | `/attendance/summary` | Retrieve attendance statistics |
 | GET | `/notifications` | Retrieve registered notifications |
 
 ### 5. Automated Testing
+
 The project includes 14 automated tests covering:
+
 - Attendance validation
 - Notification generation
 - Duplicate prevention
@@ -55,6 +61,7 @@ The project includes 14 automated tests covering:
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js with built-in SQLite support
 - npm
 
@@ -74,7 +81,9 @@ npx tsx src/server.ts
 
 The API runs locally at:
 
-`http://localhost:3002`
+```text
+http://localhost:3002
+```
 
 ### Run the Attendance Demo
 
@@ -90,7 +99,9 @@ npx tsx src/generateReport.ts
 
 The report is saved to:
 
-`output/attendance-report.pdf`
+```text
+output/attendance-report.pdf
+```
 
 ### Run Automated Tests
 
@@ -100,23 +111,24 @@ npx tsx --test src/*.test.ts
 
 ## Project Architecture
 
-```text
-Sample Attendance Data
-        |
-        v
-Attendance Processing
-        |
-        v
-Attendance Status Detection
-        |
-        v
-Notification Generation
-        |
-        v
-SQLite Notification Registry
+```mermaid
+flowchart TD
+    A[Sample Attendance Data] --> B[Attendance Processing]
+    B --> C[Attendance Status Detection]
+    C --> D[Notification Generation]
+    D --> E[SQLite Notification Registry]
 ```
 
 The Express API provides access to attendance summaries and registered notification records.
+
+## Learning Objectives
+
+- Understand backend application workflows.
+- Explore REST API concepts and implementations.
+- Understand database storage and data persistence.
+- Explore automation and notification logic.
+- Learn about automated testing and debugging.
+- Understand how different software components interact.
 
 ## Current Limitations
 
@@ -142,7 +154,7 @@ This project is an educational portfolio demonstration.
 
 ## Privacy
 
-This repository contains independently written demonstration code and synthetic employee data.
+This repository contains demonstration code and synthetic employee data.
 
 It does not include proprietary company source code, production credentials, or real employee records.
 
